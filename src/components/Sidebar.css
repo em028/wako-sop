@@ -1,0 +1,68 @@
+/* Sidebarの基本スタイル */
+.sidebar {
+    /* 画面左端に固定する */
+    position: fixed;
+    top: 56px; /* ヘッダーの高さ（例として56px）の分だけ下げる */
+    left: 0;
+    
+    /* 初期状態では自身の幅分だけ左に隠しておく */
+    /* ここでは transform を使うことで、ハードウェアアクセラレーションが効き、滑らかなアニメーションになります */
+    transform: translateX(-100%); 
+    
+    width: 280px; /* サイドバーの幅の例 */
+    height: calc(100% - 56px); /* 画面全体からヘッダー高さを引いた高さ */
+    background-color: #f8f9fa; /* 背景色の例 */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    
+    /* ヘッダーよりZ-Indexを低くし、メインコンテンツより高くする (例: 90) */
+    z-index: 90; 
+    
+    /* スライドアニメーション */
+    transition: transform 0.3s ease-out;
+    
+    /* コンテンツがサイドバーからはみ出た場合にスクロール可能にする */
+    overflow-y: auto; 
+}
+
+/* Sidebarが開いているとき (App.jsでis-openクラスが付与される) */
+.sidebar.is-open {
+    /* 隠れていたサイドバーを元の位置 (translateX(0)) にスライドして表示 */
+    transform: translateX(0);
+}
+
+/* オーバーレイ（背景）のスタイル */
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* 半透明の黒 */
+    z-index: 80; /* サイドバーより低く、メインコンテンツより高く */
+    transition: opacity 0.3s ease;
+}
+
+/* メニューリストのスタイル */
+.procedure-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.procedure-link {
+    display: block;
+    width: 100%;
+    padding: 15px 16px;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.1s;
+}
+
+.procedure-link:hover {
+    background-color: #e9ecef;
+}

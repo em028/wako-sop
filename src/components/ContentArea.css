@@ -1,0 +1,28 @@
+/* App.js のメインコンテンツエリア */
+.main-content {
+    /* 固定ヘッダーの高さ（例: 56px）分だけ上部にパディングを入れる */
+    padding-top: 56px; 
+    /* モバイルでの見やすさのために左右に余白を設ける */
+    padding-left: 16px; 
+    padding-right: 16px;
+    padding-bottom: 30px; /* 下部にも余白 */
+}
+
+/* ContentArea のスタイル */
+.content-area {
+    /* コンテンツエリアのスタイル調整 */
+}
+
+.content-title {
+    margin-top: 20px;
+    font-size: 24px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.content-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    white-space: pre-wrap; /* テキストの改行を保持する場合に便利 */
+}

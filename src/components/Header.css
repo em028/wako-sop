@@ -1,0 +1,67 @@
+/* header-containerの基本的なスタイル */
+.header-container {
+    /* 画面上部に固定する */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 56px; /* 高さの例 */
+    background-color: #007bff; /* 会社カラーなどの例 */
+    color: white;
+    
+    /* 他の要素より手前に表示する */
+    z-index: 100; 
+    
+    /* 会社名とボタンを横並びにして中央揃えにする */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.company-name {
+    font-size: 18px;
+    margin: 0;
+}
+/* メニューボタンの基本スタイル */
+.menu-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* ハンバーガーアイコン（3本線）のスタイル */
+.menu-icon {
+    width: 24px;
+    height: 20px;
+    position: relative;
+}
+
+.icon-line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    left: 0;
+    transition: all 0.3s ease; /* スムーズなアニメーションのため */
+}
+
+.line-1 { top: 0; }
+.line-2 { top: 9px; }
+.line-3 { top: 18px; }
+
+/* サイドバーが開いている (is-openクラスが付与されている) 時のスタイル */
+.menu-button.is-open .line-1 {
+    transform: translateY(9px) rotate(45deg); /* 中央に移動して斜め45度回転 */
+}
+
+.menu-button.is-open .line-2 {
+    opacity: 0; /* 中央の線を非表示 */
+}
+
+.menu-button.is-open .line-3 {
+    transform: translateY(-9px) rotate(-45deg); /* 中央に移動して斜め-45度回転 */
+}
