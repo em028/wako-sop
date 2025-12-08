@@ -29,9 +29,21 @@
     background: none;
     border: none;
     cursor: pointer;
-    padding: 10px;
+    padding-top: 10px;
+		padding-right: 30px;
+		padding-left: 0px;
+		padding-bottom: 10px;
 }
-
+/* Header.js の .menu-button に対するCSS */
+.menu-button:focus {
+    /* キーボードフォーカス時などに表示される枠線を非表示にする */
+    outline: none; 
+}
+/*
+  💡 注意点: アクセシビリティの観点からは、キーボードユーザーのために outline: none; ではなく、
+  :focus-visible などを使ってデザインを調整することが推奨されますが、今回のモバイル向けアプリでは
+  デザインの優先度が高い場合、この設定が一般的です。
+*/
 /* ハンバーガーアイコン（3本線）のスタイル */
 .menu-icon {
     width: 24px;

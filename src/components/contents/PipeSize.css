@@ -1,0 +1,43 @@
+
+.pipe-size-table-container {
+    margin: 20px auto;
+    max-width: 600px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pipe-size-table-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.pipe-size-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden; /* 角丸を適用するために必要 */
+}
+
+.pipe-size-table-container th, 
+.pipe-size-table-container td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.pipe-size-table-container thead th {
+    background-color: #007bff; /* ヘッダーの背景色（青） */
+    color: white;
+    font-weight: 600;
+}
+
+.pipe-size-table-container tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* 偶数行の背景色 */
+}
+
+.pipe-size-table-container tbody tr:hover {
+    background-color: #f1f1f1; /* ホバー時の色 */
+}
+

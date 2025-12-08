@@ -1,0 +1,50 @@
+.bolt-size-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 1em;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* テーブルヘッダーのスタイル */
+.bolt-size-table table thead tr {
+    background-color: #009879;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* セルとヘッダーのパディング */
+.bolt-size-table table th,
+.bolt-size-table table td {
+    padding: 12px 15px;
+    text-align: center; /* セル内のテキストを中央揃え */
+}
+
+/* テーブル本体の行のスタイル */
+.bolt-size-table table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.bolt-size-table table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3; /* 偶数行の背景色 */
+}
+
+.bolt-size-table table tbody tr:last-of-type {
+    border-bottom: 2px solid #009879; /* 最後の行の下線 */
+}
+
+.bolt-size-table table tbody tr:hover {
+    background-color: #ddd; /* ホバー時の背景色 */
+}
+
+/* 注意書きのスタイル */
+.note {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 15px;
+    padding: 10px;
+    border-left: 4px solid #009879;
+    background-color: #f9f9f9;
+}
+

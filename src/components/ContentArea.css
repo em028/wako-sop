@@ -3,8 +3,8 @@
     /* 固定ヘッダーの高さ（例: 56px）分だけ上部にパディングを入れる */
     padding-top: 56px; 
     /* モバイルでの見やすさのために左右に余白を設ける */
-    padding-left: 16px; 
-    padding-right: 16px;
+    padding-left: 8px; 
+    padding-right: 8px;
     padding-bottom: 30px; /* 下部にも余白 */
 }
 
@@ -21,7 +21,7 @@
 }
 
 .content-text {
-    font-size: 16px;
+    font-size: 10px;
     line-height: 1.8;
     color: #444;
     white-space: pre-wrap; /* テキストの改行を保持する場合に便利 */

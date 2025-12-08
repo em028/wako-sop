@@ -3,15 +3,19 @@ import Header from './components/Header';
 import Sidebar from './components/Sidebar';
 import ContentArea from './components/ContentArea';
 // スタイリングファイル（例: App.css）は別途作成してください
+import {PipeSize} from "./components/contents/PipeSize.jsx";
+import {BoltSize} from "./components/contents/BoltSize.jsx";
+import {TapSize} from "./components/contents/TapSize.jsx";
+import {Etc} from "./components/contents/Etc.jsx";
 import './App.css';
 
 // 会社の作業手順書データを仮に定義
 // 実際にはAPIから取得したり、別ファイルで管理します
 const procedureData = [
-  { id: 1, title: "PC初期設定手順", content: "電源を入れ、設定画面からWi-Fiを接続し..." },
-  { id: 2, title: "社内チャットツールの使い方", content: "アカウントを作成し、部署ごとのグループに参加します..." },
-  { id: 3, title: "備品発注申請の流れ", content: "申請書をダウンロードし、必要事項を記入後..." },
-  { id: 4, title: "緊急時の連絡体制", content: "まずは直属の上司に連絡。不在の場合は..." },
+  { id: 1, title: "配管サイズ対応表", content: PipeSize },
+  { id: 2, title: "ボルトサイズ一覧表", content: BoltSize },
+  { id: 3, title: "下穴径一覧表 (mm)", content: TapSize },
+  { id: 4, title: "etc...", content: Etc },
 ];
 
 function App() {
@@ -42,7 +46,7 @@ function App() {
       {/* 1. 固定ヘッダー */}
       {/* isSidebarOpenの状態と開閉関数を渡す */}
       <Header 
-        companyName="〇〇株式会社" 
+        companyName="㈲和光工業ハリガミーズ" 
         onMenuButtonClick={toggleSidebar} 
         isSidebarOpen={isSidebarOpen}
       />
