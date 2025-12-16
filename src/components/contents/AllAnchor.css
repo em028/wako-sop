@@ -1,0 +1,78 @@
+/* アンカー表のコンテナ全体 */
+.anchor-table-container {
+		margin: 20px auto;
+    max-width: 100%; /* 画面幅いっぱいに広がるように設定 */
+    /* ★★重要★★ 横スクロールを可能にする設定 */
+    overflow-x: auto;
+    /* スクロールバーを見えやすくするため、少し余白を取るのがおすすめ */
+    padding-bottom: 15px;
+}
+
+/* タイトル */
+.anchor-table-container h2 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.9em;
+    border: 1px solid #ddd;
+    /* スマホでも見やすいように、セル内の最小幅を設定しておくと文字が潰れにくい */
+    min-width: 400px; 		
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* テーブル本体 */
+.anchor-drill-guide {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto 15px;
+    background-color: #fff;
+}
+
+/* テーブルのヘッダー */
+.anchor-drill-guide thead th {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 15px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #0056b3;
+}
+
+/* テーブルのセル */
+.anchor-drill-guide tbody td {
+    padding: 10px 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+    color: #555;
+}
+
+/* 偶数行の背景色（ゼブラストライプ） */
+.anchor-drill-guide tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ホバー時の視覚的フィードバック */
+.anchor-drill-guide tbody tr:hover {
+    background-color: #e9ecef;
+    transition: background-color 0.3s ease;
+}
+
+/* よく使われるサイズを強調表示 */
+.recommended-size {
+    background-color: #aeedf2 !important; /* 目立つ黄色 */
+    font-weight: bold;
+    color: #333;
+}
+
+/* 注釈 */
+.note {
+    text-align: left;
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 1px dashed #ccc;
+}

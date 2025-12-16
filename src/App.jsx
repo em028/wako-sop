@@ -6,6 +6,7 @@ import ContentArea from './components/ContentArea';
 import {PipeSize} from "./components/contents/PipeSize.jsx";
 import {BoltSize} from "./components/contents/BoltSize.jsx";
 import {TapSize} from "./components/contents/TapSize.jsx";
+import {AllAnchor} from "./components/contents/AllAnchor.jsx";
 import {Etc} from "./components/contents/Etc.jsx";
 import './App.css';
 
@@ -15,7 +16,8 @@ const procedureData = [
   { id: 1, title: "配管サイズ対応表", content: PipeSize },
   { id: 2, title: "ボルトサイズ一覧表", content: BoltSize },
   { id: 3, title: "下穴径一覧表 (mm)", content: TapSize },
-  { id: 4, title: "etc...", content: Etc },
+  { id: 4, title: "オールアンカー下穴ドリル径", content: AllAnchor },
+  { id: 5, title: "etc...", content: Etc },
 ];
 
 function App() {

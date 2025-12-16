@@ -38,13 +38,4 @@
     background-color: #ddd; /* ホバー時の背景色 */
 }
 
-/* 注意書きのスタイル */
-.note {
-    font-size: 0.9em;
-    color: #555;
-    margin-top: 15px;
-    padding: 10px;
-    border-left: 4px solid #009879;
-    background-color: #f9f9f9;
-}
 
