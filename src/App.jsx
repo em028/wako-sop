@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Sidebar from './components/Sidebar';
 import ContentArea from './components/ContentArea';
 // スタイリングファイル（例: App.css）は別途作成してください
+import {Menu} from "./components/contents/Menu.jsx";
 import {PipeSize} from "./components/contents/PipeSize.jsx";
 import {BoltSize} from "./components/contents/BoltSize.jsx";
 import {TapSize} from "./components/contents/TapSize.jsx";
@@ -13,11 +14,12 @@ import './App.css';
 // 会社の作業手順書データを仮に定義
 // 実際にはAPIから取得したり、別ファイルで管理します
 const procedureData = [
-  { id: 1, title: "配管サイズ対応表", content: PipeSize },
-  { id: 2, title: "ボルトサイズ一覧表", content: BoltSize },
-  { id: 3, title: "下穴径一覧表 (mm)", content: TapSize },
-  { id: 4, title: "オールアンカー下穴ドリル径", content: AllAnchor },
-  { id: 5, title: "etc...", content: Etc },
+  { id: 1, title: "メニュー", content: Menu },
+  { id: 2, title: "配管サイズ対応表", content: PipeSize },
+  { id: 3, title: "ボルトサイズ一覧表", content: BoltSize },
+  { id: 4, title: "下穴径一覧表 (mm)", content: TapSize },
+  { id: 5, title: "オールアンカー下穴ドリル径", content: AllAnchor },
+  { id: 6, title: "etc...", content: Etc },
 ];
 
 function App() {
