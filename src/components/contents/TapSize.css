@@ -1,7 +1,7 @@
    /* このコンテナがスクロールを制御する */
     .table-container {
         margin: 20px auto;
-        max-width: 100%; /* 画面幅いっぱいに広がるように設定 */
+        width: 100%; /* 画面幅いっぱいに広がるように設定 */
         
         /* ★★重要★★ 横スクロールを可能にする設定 */
         overflow-x: auto; 
@@ -10,7 +10,7 @@
     }
 
     .table-container table {
-        /* width: 100%; の指定を削除 */
+        width: 100%; 
         /* width指定をなくすことで、テーブルは本来の幅（コンテンツ量に応じた幅）を維持します */
         border-collapse: collapse;
         margin-top: 10px;
